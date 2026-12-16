@@ -514,3 +514,69 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+/* Fix: date input overflow on iOS */
+
+.form-field,
+.form-row {
+    min-width: 0;
+}
+
+.form-field input,
+.form-field select {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.form-field input[type="date"] {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.form-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 768px) {
+    .form-row {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+/* iOS FIX — DATE INPUT WIDTH */
+
+.reservation-form,
+.form-row,
+.form-field {
+    min-width: 0;
+}
+
+.form-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.form-field input[type="date"] {
+    -webkit-appearance: none;
+    appearance: none;
+
+    display: block;
+    box-sizing: border-box;
+
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+
+    text-align: left;
+}
+
+.form-field input[type="date"]::-webkit-date-and-time-value {
+    min-height: 1.2em;
+    text-align: left;
+}
+
+@media (max-width: 768px) {
+    .form-row {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
