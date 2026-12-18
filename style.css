@@ -63,7 +63,7 @@ body {
 }
 
 .subtitle {
-    color: #a17b51;
+    color: #765331;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 3px;
@@ -78,7 +78,7 @@ body {
 }
 
 .hero-description {
-    color: #777067;
+    color: #625b52;
     line-height: 1.8;
     max-width: 400px;
     margin-bottom: 30px;
@@ -86,7 +86,7 @@ body {
 
 .main-button {
     display: inline-block;
-    background: #a17b51;
+    background: #765331;
     color: white;
     text-decoration: none;
     padding: 16px 27px;
@@ -118,7 +118,7 @@ body {
 }
 
 .about > p:last-child {
-    color: #777067;
+    color:  #625b52;
     line-height: 1.9;
 }
 
@@ -152,14 +152,14 @@ body {
 }
 
 .menu-card p {
-    color: #777067;
+    color: #625b52;
     font-size: 13px;
     margin-bottom: 20px;
 }
 
 .menu-card span {
     font-weight: 800;
-    color: #a17b51;
+    color: #765331;
 }
 
 /* CONTACTS */
@@ -180,7 +180,7 @@ body {
 footer {
     padding: 25px;
     text-align: center;
-    color: #777067;
+    color: #625b52;
     font-size: 12px;
 }
 
@@ -224,7 +224,7 @@ footer {
 }
 
 .menu-description {
-    color: #777067;
+    color: #625b52;
     font-size: 14px;
     margin-top: 12px;
 }
@@ -287,11 +287,11 @@ footer {
 .menu-card-top span {
     font-size: 15px;
     font-weight: 800;
-    color: #a17b51;
+    color: #765331;
 }
 
 .menu-card-content p {
-    color: #777067;
+    color: #625b52;
     font-size: 13px;
     line-height: 1.7;
 }
@@ -430,7 +430,7 @@ footer {
 }
 
 .reservation-intro > p:last-child {
-    color: #777067;
+    color: #625b52;
     line-height: 1.9;
     max-width: 370px;
 }
@@ -488,7 +488,7 @@ footer {
 
 .demo-note {
     font-size: 11px;
-    color: #898176;
+    color:  #625b52;
     line-height: 1.6;
 }
 
@@ -579,4 +579,7 @@ footer {
     .form-row {
         grid-template-columns: minmax(0, 1fr);
     }
+}
+.contacts .subtitle {
+    color: #c1b9ae;
 }

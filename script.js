@@ -16,10 +16,19 @@ function getTodayDate() {
 // Устанавливаем минимальную дату
 dateInput.min = getTodayDate();
 
-// Проверяем дату сразу после выбора
-dateInput.addEventListener("change", function() {
-    if (dateInput.value && dateInput.value < getTodayDate()) {
+// Проверяем дату после завершения ввода
+function validateSelectedDate() {
+    const selectedDate = dateInput.value;
+
+    if (!selectedDate) {
+        dateInput.setCustomValidity("");
+        message.textContent = "";
+        return;
+    }
+
+    if (selectedDate < getTodayDate()) {
         dateInput.value = "";
+
         dateInput.setCustomValidity(
             "Нельзя выбрать прошедшую дату."
         );
@@ -32,7 +41,27 @@ dateInput.addEventListener("change", function() {
         dateInput.setCustomValidity("");
         message.textContent = "";
     }
-});
+}
+
+// Определяем iPhone и iPad
+const isIOS =
+    /iPhone|iPad|iPod/i.test(navigator.userAgent) ||
+    (navigator.platform === "MacIntel" &&
+     navigator.maxTouchPoints > 1);
+
+// На iPhone проверяем после выбора даты
+if (isIOS) {
+    dateInput.addEventListener(
+        "change",
+        validateSelectedDate
+    );
+} else {
+    // На компьютере проверяем после выхода из поля
+    dateInput.addEventListener(
+        "blur",
+        validateSelectedDate
+    );
+}
 
 // Обрабатываем бронирование
 form.addEventListener("submit", function(event) {
